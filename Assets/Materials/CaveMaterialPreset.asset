@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60f0600029a4eef4da74ab1da333208a, type: 3}
+  m_Name: CaveMaterialPreset
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Cave.MaterialPreset
+  _stone: {fileID: 2100000, guid: 0d774a95efaf3244da8d5e2a87785515, type: 2}
+  _bedrock: {fileID: 2100000, guid: 02318730e093a6a43b9db167d3865c54, type: 2}
+  _gold: {fileID: 2100000, guid: 3454da4befe67594fad5b7d0b5e75e18, type: 2}
+  _ruby: {fileID: 2100000, guid: a04b64ca9d7c7e645a73f866656bd002, type: 2}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef12ade633470cb4d82863de02f41890, type: 3}
+  m_Name: Gold
+  m_EditorClassIdentifier: Assembly-CSharp::VoronoiSettings
+  baseColor: {r: 0.49019608, g: 0.49019608, b: 0.5019608, a: 1}
+  secondaryColor: {r: 0.39215687, g: 0.39215687, b: 0.40392157, a: 1}
+  cellDensity: 17
+  colorVariation: 0.05
+  borderStrength: 0.2
+  borderWidth: 4
+  oreAmount: 0.25
+  oreInset: 3.6
+  oreEdgePadding: 4
+  oreColor: {r: 0.8627451, g: 0.7019608, b: 0.26666668, a: 1}
